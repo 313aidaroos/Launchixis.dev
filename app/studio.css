@@ -26,3 +26,5 @@ html{scroll-behavior:smooth;scroll-padding-top:90px}body{font-family:'DM Sans',A
 .studio-footer .ixis-companies { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: .4rem .9rem; font-size: .85rem; }
 .studio-footer .ixis-companies strong { margin-right: .4rem; }
 .nav-glyph { display: inline-flex; width: 1.25em; justify-content: center; line-height: 1; }
+/* Right to left: Cixy and her card sit on the right of the hero art, so the headline keeps its place on the left. */
+[dir=rtl] .launch-hero{flex-direction:row-reverse}
