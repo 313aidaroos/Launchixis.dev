@@ -183,3 +183,7 @@ Roles: AI Architect. Text only. No Vercel env change. No migration. No secret pr
 - Where: `lib/ai/cixy-llm.js`, `lib/cixy.js`, `app/api/cixy/route.js`, `tests/cixy-llm.test.mjs`, `.env.example`. `package-lock.json` also moves ESLint's dev dependency `cross-spawn` from 7.0.6 to 7.1.2 so `npm audit --audit-level=high` passes. Moderate `minimatch` findings were left as they are.
 - Not done: no Vercel variable was set or changed. This repo has no Anthropic tool-calling or vision call to leave on Anthropic.
 - Undo: revert this commit and the lockfile commit that follows it. Cixy chat goes back to Anthropic only, and `cross-spawn` goes back to 7.0.6. If the five new env names were added on Vercel later, remove `CLOUDFLARE_AI_ACCOUNT_ID`, `CLOUDFLARE_AI_API_TOKEN`, `GEMINI_API_KEY`, `OPENROUTER_API_KEY`, and `GROQ_API_KEY`. This change does not set them.
+
+## 2026-12-09 — Bosco: free-AI env added in Vercel, PR merged
+- Added env names only (no values here): GEMINI_API_KEY, OPENROUTER_API_KEY, CLOUDFLARE_AI_API_TOKEN, CLOUDFLARE_AI_ACCOUNT_ID, on Vercel project launchixis, Production and Preview, as sensitive. The Cixy free-AI PR was then squash-merged on Awad's go (2026-12-09).
+- Undo: revert the merge commit and delete those 4 env vars from the Vercel project.
