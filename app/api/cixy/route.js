@@ -6,6 +6,8 @@ import { scopeLaunches, adminOf } from "../../../lib/access.js";
 import { checklistAccess } from "../../../lib/product-access.js";
 import { json, failure, readJson, sameOrigin, problem } from "../../../lib/http.js";
 export const dynamic = "force-dynamic";
+/** Cloudflare 15s + Gemini 15s + OpenRouter 6s + Groq 6s + Anthropic 12s. */
+export const maxDuration = 60;
 export async function POST(request) {
   try {
     sameOrigin(request);

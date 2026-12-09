@@ -85,3 +85,7 @@ Owner requested the assessment improvements and merge. Added a private admin ope
 - Changed: combined footer, cleanups, and card-or-Ixis onto `grok/launch-prep-combined` (supersedes #32, #33, and #34).
 - Why: those three branches conflicted with main after #31 merged. One branch keeps every note, changelog entry, and the README payment section. Migration not applied. Env not changed.
 - 2026-10-17 — Grok (Launchixis Lead) via CloudAgent: schema record, world-client sync (aidaroosholding, 1,000 starter Ixis kept), and a purchase smoke script (branch grok/launch-prep-2). No migration applied. Env not changed.
+
+## 2026-12-09 — Grok
+- Changed: Cixy text now tries Cloudflare Workers AI, Gemini, OpenRouter, then Groq before Anthropic (`lib/ai/cixy-llm.js`, `lib/cixy.js`, `/api/cixy`). Wallet, bank, card, and trading or account secrets stay on Anthropic. New env names are listed in `.env.example`. No Vercel env or settings were changed.
+- Why: the shared Anthropic account is out of credit and returns 400 "credit balance is too low". Free providers answer first so Cixy keeps working.
