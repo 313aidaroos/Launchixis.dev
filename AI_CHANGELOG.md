@@ -89,3 +89,5 @@ Owner requested the assessment improvements and merge. Added a private admin ope
 ## 2026-12-09 — Grok
 - Changed: Cixy text now tries Cloudflare Workers AI, Gemini, OpenRouter, then Groq before Anthropic (`lib/ai/cixy-llm.js`, `lib/cixy.js`, `/api/cixy`). Wallet, bank, card, and trading or account secrets stay on Anthropic. New env names are listed in `.env.example`. No Vercel env or settings were changed.
 - Why: the shared Anthropic account is out of credit and returns 400 "credit balance is too low". Free providers answer first so Cixy keeps working.
+- Changed: `package-lock.json` bumps the dev-only `cross-spawn` dependency of ESLint from 7.0.6 to 7.1.2.
+- Why: CI `npm audit --audit-level=high` failed on a critical advisory in 7.0.6. Moderate `minimatch` findings were left as they are.
