@@ -1,6 +1,6 @@
-# Launchixis launch readiness: official launch Jan 1, 2027
+# Launchixis launch readiness: official launch Q2 2027
 
-Written 2026-10-14 (CT) by Grok (Launchixis Lead) from a full read of `main` @ `dc45178`. Beta is live now; marketing starts Dec 1, 2026.
+Written 2026-10-14 (CT) by Grok (Launchixis Lead) from a full read of `main` @ `dc45178`. Beta is live now; marketing starts Mar 1, 2027 (default chosen 2026-12-19 to fit the Q2 launch).
 
 ## Done (on main / live at launchixis.vercel.app)
 - Colorful Cixy launch-studio theme (#26). Keep it. No redesign.
