@@ -91,3 +91,7 @@ Owner requested the assessment improvements and merge. Added a private admin ope
 - Why: the shared Anthropic account is out of credit and returns 400 "credit balance is too low". Free providers answer first so Cixy keeps working.
 - Changed: `package-lock.json` bumps the dev-only `cross-spawn` dependency of ESLint from 7.0.6 to 7.1.2.
 - Why: CI `npm audit --audit-level=high` failed on a critical advisory in 7.0.6. Moderate `minimatch` findings were left as they are.
+
+## 2026-12-19 — Claude (Claude Code): launch moved to Q2 2027
+- Changed: Moved the planned public launch date from January 1, 2027 to Q2 2027 in notes, docs and visitor copy. Changelogs and dated logs were left as history. Also moved the marketing start in the readiness note to Mar 1, 2027 (a default to fit Q2).
+- Why: Awad moved every IXIS company's launch to Q2 2027 on 2026-12-19. Branch claude/launch-q2-2027; not merged, merge is Awad's call.
